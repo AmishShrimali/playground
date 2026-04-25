@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Carter | Personal Website</title>
+    <meta
+      name="description"
+      content="Personal website for Alex Carter: software builder, writer, and coffee enthusiast."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#home">Alex Carter</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">Hello, I’m Alex 👋</p>
+        <h1>I build useful web products and write about what I learn.</h1>
+        <p class="subtitle">
+          I’m a full-stack developer focused on clean UX, reliable systems, and rapid iteration.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h2>About Me</h2>
+        <p>
+          I enjoy turning ideas into products people actually use. My current interests are AI-powered
+          developer tools, performance-minded frontend architecture, and delightful interfaces.
+        </p>
+      </section>
+
+      <section id="projects" class="section container">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+          <article class="card">
+            <h3>Habit Loop</h3>
+            <p>Habit tracking app with weekly insights and frictionless logging.</p>
+            <a href="#" aria-label="View Habit Loop project">View project →</a>
+          </article>
+          <article class="card">
+            <h3>Writer’s Compass</h3>
+            <p>AI-assisted writing workspace for outlining, drafting, and editing in one place.</p>
+            <a href="#" aria-label="View Writer's Compass project">View project →</a>
+          </article>
+          <article class="card">
+            <h3>Fit API</h3>
+            <p>REST API for personalized workout plans and progress analytics.</p>
+            <a href="#" aria-label="View Fit API project">View project →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2>Contact</h2>
+        <p>Want to collaborate or say hello? I’d love to hear from you.</p>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:alex@example.com">alex@example.com</a></li>
+          <li>GitHub: <a href="https://github.com" target="_blank" rel="noreferrer">@alexcarter</a></li>
+          <li>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noreferrer">Alex Carter</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Alex Carter. Built with HTML, CSS, and JavaScript.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
